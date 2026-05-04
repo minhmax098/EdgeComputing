@@ -35,3 +35,9 @@ Explanation
 This project sends sample edge computing data from a local Python program to Amazon AWS. The data is formatted as JSON and uploaded to an Amazon S3 bucket using the boto3 SDK.
 
 This simulates how an edge device can send collected data to the cloud for storage and further processing.
+
+Send data to MQTT Broker
+
+Broker: broker.hivemq.com
+Port: 1883
+Topic: edge/demo/data
